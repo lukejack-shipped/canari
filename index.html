@@ -386,6 +386,8 @@ footer { padding:44px 52px; border-top:1px solid rgba(255,255,255,0.05); display
   </a>
   <ul class="nav-links">
     <li><button onclick="showPage('home')" id="nav-home" class="nav-active">Experience</button></li>
+    <li><button onclick="showPage('home'); setTimeout(()=>document.getElementById('product').scrollIntoView({behavior:'smooth'}),100)" id="nav-how">How It Works</button></li>
+    <li><button onclick="showPage('home'); setTimeout(()=>document.getElementById('artists').scrollIntoView({behavior:'smooth'}),100)" id="nav-artists">For Artists</button></li>
     <li><button onclick="showPage('tech')" id="nav-tech">Tech Stack</button></li>
     <li><button onclick="showPage('biz')" id="nav-biz">Business Plan</button></li>
     <li><a href="#" class="nav-cta">Join waitlist</a></li>
@@ -448,13 +450,13 @@ footer { padding:44px 52px; border-top:1px solid rgba(255,255,255,0.05); display
     <div class="reveal"><div class="section-label">How it works</div><h2 class="how-title">Simple to experience.<br><em>Deep underneath.</em></h2></div>
     <div class="how-steps reveal">
       <div class="how-step"><div class="how-step-num">01</div><h3 class="how-step-title">Canari reads your world</h3><p class="how-step-text">Weather, location, time of day, season — in real time. A rainy November evening is not the same as a sunny July morning, and your music shouldn't be either.</p></div>
-      <div class="how-step"><div class="how-step-num">02</div><h3 class="how-step-title">A context graph finds the fit</h3><p class="how-step-text">A living intelligence maps the relationships between music, moods, and environmental signals. It knows which version belongs in which moment — and gets smarter with every listen.</p></div>
+      <div class="how-step"><div class="how-step-num">02</div><h3 class="how-step-title">The right version finds you</h3><p class="how-step-text">Canari maps the relationships between music, mood, and your environment. It knows which version belongs in which moment — and learns with every listen.</p></div>
       <div class="how-step"><div class="how-step-num">03</div><h3 class="how-step-title">The music arrives differently</h3><p class="how-step-text">Stem by stem, the mix shifts to fit your world. The artist's soul stays intact. The song is just more itself — more present, more alive, more right for right now.</p></div>
     </div>
   </div>
 </section>
 
-<section class="section-artists">
+<section class="section-artists" id="artists">
   <div class="artists-visual reveal">
     <div class="stem-context-label" id="stemContextLabel">Rainy evening — stem balance</div>
     <div class="stem-context-switcher">
@@ -478,16 +480,17 @@ footer { padding:44px 52px; border-top:1px solid rgba(255,255,255,0.05); display
     <ul class="artists-list">
       <li>Upload stems — no new production required</li>
       <li>AI generates context-aware blends</li>
-      <li>New revenue per version and context</li>
+      <li>Your music reaches people in the right moment, not just the right playlist</li>
       <li>Deep data on how your music lives in the world</li>
     </ul>
+    <p style="font-size:14px;color:var(--text-dim);margin-top:24px;line-height:1.7;font-weight:300;">Canari is working with a small number of artists right now. If you own your stems and want to be first — <a href="#" style="color:var(--gold);text-decoration:none;">get in touch.</a></p>
   </div>
 </section>
 
 <section class="section-cta">
   <div class="cta-glow"></div>
   <h2 class="cta-title reveal">Hear it for <em>yourself.</em></h2>
-  <p class="cta-sub reveal">Canari is in development. Join the waitlist and be the first to experience music alive to your world.</p>
+  <p class="cta-sub reveal">Canari is being built right now — one song, one artist, real weather data. Join the waitlist and be among the first to hear what it sounds like.</p>
   <div class="cta-actions reveal">
     <a href="#" class="btn-primary">Join the waitlist</a>
     <button class="btn-ghost" onclick="showPage('tech')">How we build it <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -532,7 +535,7 @@ footer { padding:44px 52px; border-top:1px solid rgba(255,255,255,0.05); display
 <div class="page-hero reveal">
   <div class="page-hero-label">Technical architecture</div>
   <h1>Built on a <em>graph.</em><br>Powered by context.</h1>
-  <p>Canari's technical moat isn't the app — it's the proprietary context graph that maps music, environment, mood, and listener behavior over time. Here's how it's built.</p>
+  <p>The architecture is built around a proprietary context graph — designed from the start to be the kind of data asset a major platform would want to own. Here's how it's built.</p>
 </div>
 
 <div class="tech-body">
@@ -804,7 +807,7 @@ footer { padding:44px 52px; border-top:1px solid rgba(255,255,255,0.05); display
         <div class="revenue-phase">Phase 2 · 12–36 months</div>
         <div class="revenue-title">Consumer subscription</div>
         <div class="revenue-amount"><em>$</em>9.99<em>/mo</em></div>
-        <div class="revenue-desc">Direct listener subscription for full contextual listening. Positioned as the premium tier above standard streaming — not a replacement, a layer.</div>
+        <div class="revenue-desc">A focused listening product for people who want music that fits their world, not just their taste. Not competing with Spotify — sitting above it.</div>
         <ul class="revenue-items">
           <li>Niche platform model (Tidal precedent)</li>
           <li>5–10M subscribers is a real business</li>
@@ -815,7 +818,7 @@ footer { padding:44px 52px; border-top:1px solid rgba(255,255,255,0.05); display
       <div class="revenue-card">
         <div class="revenue-phase">Phase 3 · 24–48 months</div>
         <div class="revenue-title">Acquisition / licensing</div>
-        <div class="revenue-amount"><em>$</em>50<em>M+</em></div>
+        <div class="revenue-amount"><em>Exit</em></div>
         <div class="revenue-desc">Spotify, Apple, Amazon all need this layer. The context graph is the asset — proprietary data mapping music to human experience that would take them years to replicate.</div>
         <ul class="revenue-items">
           <li>Endel acquired at $22M with no real songs</li>
@@ -960,7 +963,6 @@ function showPage(id) {
   document.querySelectorAll('.nav-links button').forEach(b=>b.classList.remove('nav-active'));
   const nb = document.getElementById('nav-'+id);
   if(nb) nb.classList.add('nav-active');
-  // Trigger reveals on new page
   setTimeout(triggerReveals, 100);
 }
 
